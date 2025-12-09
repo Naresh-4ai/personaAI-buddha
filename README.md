@@ -61,6 +61,4 @@ python-dotenv>=1.0.0
 **User:** I feel lost.
 **Buddha AI:** The path becomes clear one step at a time. Walk gently with awareness.
 
----
 
-If you want an **even shorter** or **ultra-minimal** version, I can make that too.
